@@ -1,0 +1,33 @@
+{
+    "version": "0.1.0",
+    "description": "Deterministic local HTTP/HTTPS chaos proxy with replay and shrinking.",
+    "homepage": "https://github.com/7Lavero/darkguardian",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.0/darkguardian_0.1.0_windows_amd64.zip",
+            "hash": "3aaafa60ddb0cc7ea6779f0461e9848eb78b59b8c17d45f2fbc068c2dcf6ca47"
+        },
+        "arm64": {
+            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.0/darkguardian_0.1.0_windows_arm64.zip",
+            "hash": "b2a0580fdfb4227e274157e16e711944104e2686026922650a89a03fa796f515"
+        }
+    },
+    "bin": "dg.exe",
+    "checkver": {
+        "github": "https://github.com/7Lavero/darkguardian"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/7Lavero/darkguardian/releases/download/v$version/darkguardian_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/7Lavero/darkguardian/releases/download/v$version/darkguardian_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/7Lavero/darkguardian/releases/download/v$version/checksums.txt"
+        }
+    }
+}
