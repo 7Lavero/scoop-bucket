@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.0/darkguardian_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.1/darkguardian_0.1.1_windows_amd64.zip",
             "hash": "09ab3201ddb4efa5d50ca9a5bd6887e83a6b85db3aab6f0d747d1b24f55fa928"
         },
         "arm64": {
-            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.0/darkguardian_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/7Lavero/darkguardian/releases/download/v0.1.1/darkguardian_0.1.1_windows_arm64.zip",
             "hash": "df88ae96bb1dcc0be80dff6f97d1decf512ae5fbb93e3ec434e9878e3815f0bc"
         }
     },
